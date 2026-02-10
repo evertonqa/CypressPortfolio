@@ -54,4 +54,8 @@ describe('Login', () => {
         cy.botaoLogin()
         cy.validaLoginInvalido()
     })
+    it('Login Completo - Comando Customizado', () => {
+
+        cy.loginCompleto(email, senha);
+    });
 })

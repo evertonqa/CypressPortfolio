@@ -17,3 +17,10 @@ Cypress.Commands.add('validaLoginInvalido', () => {
     cy.get('.invalid_input')
         .should('be.visible');
 })
+Cypress.Commands.add('loginCompleto', (email, senha) => {
+    cy.get('#user').type(email)
+    cy.get('#password').type(senha)
+    cy.get('#btnLogin').click()
+    cy.get('.swal2-confirm')
+        .should('be.visible')
+})

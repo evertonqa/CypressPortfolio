@@ -91,7 +91,7 @@ Cypress.Commands.add('preencheLogin', (email) => {
 
 ## 👤 Autor
 
-[Seu Nome]
+Everton Oliveira
 
 ## 📝 Licença
 
